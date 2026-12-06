@@ -42,6 +42,6 @@ If this policy changes, the new version will be posted on this page with a new e
 
 ## Contact
 
-Questions about privacy: [volotome.ranger808@slmail.me](mailto:volotome.ranger808@slmail.me?subject=Mark%20My%20World%20Privacy)
+Questions about privacy: [mmw.study194@slmail.me](mailto:mmw.study194@slmail.me?subject=Mark%20My%20World%20Privacy)
 
 Help with the app: [Support](support)

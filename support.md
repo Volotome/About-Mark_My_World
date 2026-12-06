@@ -1,6 +1,6 @@
 # Support
 
-Need help or found a bug? Email [volotome.ranger808@slmail.me](mailto:volotome.ranger808@slmail.me?subject=Mark%20My%20World%20Support) and I'll get back to you.
+Need help or found a bug? Email [mmw.study194@slmail.me](mailto:mmw.study194@slmail.me?subject=Mark%20My%20World%20Support) and I'll get back to you.
 
 ## How do I put my workouts on the map?
 
