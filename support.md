@@ -4,8 +4,19 @@ Need help or found a bug? Email [mmw.study194@slmail.me](mailto:mmw.study194@slm
 
 ## How do I put my workouts on the map?
 
-Tap the pencil button at the bottom of the map. The first time, Apple Health asks which data Mark My World may read: allow workouts and workout routes. 
-Then choose which workouts to show, how many, and their colors, and tap **Mark my world**.
+Tap **Mark my world** at the bottom of the map. The first time, Apple Health asks which data Mark My World may read: allow workouts and workout routes. Then choose which workouts to show, how many, and their colors, and tap **Mark my world**.
+
+Once the routes are on the map, the button becomes a round pencil button. Tap it to change what's shown.
+
+## Which countries have my workouts been in?
+
+Tap the globe button next to the pencil button. It lists the countries your workouts started in, and how many started in each. Tap a country to see its workouts on the map. The list counts the workouts on the map, so choose more workouts in the options to count more.
+
+Finding the countries needs an internet connection, as the app asks Apple Maps where your workouts started. The first time, that can take a while; after that, the countries it found show right away. If some couldn't be found, check your connection and tap **Try Again**. The [Privacy Policy](privacy-policy#the-list-of-countries) says what's sent to Apple.
+
+## What are the circles with numbers on the map?
+
+When the map is zoomed far out, routes can be too small to see, so circles (clusters) show how many workouts are in each area. Tap a circle to zoom in on its workouts. You can turn this off in **Mapping options > Workout clusters**.
 
 ## Why is my map empty, or a workout missing?
 
